@@ -72,6 +72,17 @@
   .line-box{background:linear-gradient(160deg,#fffaf2,#f6e6cd);text-align:center}
   .line-box .id{display:inline-block;margin:6px 0 16px;padding:4px 14px;border-radius:999px;background:#fff;border:1px dashed var(--gold);font-size:14px;color:var(--ink-soft)}
 
+  .fortune-box{background:linear-gradient(170deg,#fff8ec,#f3dfbf);border-color:#e2c48f}
+  .fortune-box .tag{display:block;width:max-content;margin:0 auto 8px;padding:2px 12px;border-radius:999px;background:var(--red-deep);color:#fff;font-size:12px;letter-spacing:.1em}
+  .perks{list-style:none;display:grid;gap:14px;margin-top:20px}
+  .perks li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.7);border-radius:14px;padding:14px}
+  .perks .ic{flex:0 0 40px;height:40px;border-radius:50%;background:#fff;border:1px solid var(--gold);color:var(--red-deep);display:flex;align-items:center;justify-content:center}
+  .perks .ic svg{width:22px;height:22px}
+  .perks b{display:block;font-family:"Noto Serif TC",serif;color:var(--red-deep);font-size:17px}
+  .perks span{font-size:14px;color:var(--ink-soft)}
+  .btn-gold{background:linear-gradient(180deg,#d9b273,#b8873f);color:#fff;box-shadow:0 8px 20px rgba(160,110,40,.3)}
+  .btn-gold:hover{box-shadow:0 10px 26px rgba(160,110,40,.42)}
+
   footer{text-align:center;font-size:13px;color:var(--ink-soft);margin:44px 0 10px;line-height:1.9}
   footer a{color:var(--red-deep);text-decoration:none}
   footer .fine{font-size:12px;opacity:.8;margin-top:10px}
@@ -143,6 +154,29 @@
     <a class="btn btn-line mt" href="https://lin.ee/HuMdAmx" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 5.9-3.5 8-5.9 1.5-1.6 2-3.2 2-4.9C22 6.6 17.5 3 12 3zM8.4 13.5H6.5c-.3 0-.5-.2-.5-.5V9.2c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.4c.3 0 .5.2.5.5s-.2.5-.5.5zm1.9-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.2c0-.3.2-.5.5-.5s.5.2.5.5V13zm4.6 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-1.9-2.6V13c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.2c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l1.9 2.6V9.2c0-.3.2-.5.5-.5s.5.2.5.5V13zm3.1-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9H18c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V9.2c0-.3.2-.5.5-.5H18c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9H18z"/></svg>
       加入官方 LINE
+    </a>
+  </section>
+
+  <div class="divider serif">✦</div>
+
+  <section class="card fortune-box">
+    <p class="tag">LINE 社群</p>
+    <h2>加入運勢情報站</h2>
+    <p class="lead">每天打開 LINE，就有老師準備的好運提醒</p>
+    <ul class="perks">
+      <li><span class="ic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span>
+        <div><b>每日開運方位</b><span>出門前看一眼，今天往哪個方向走比較順</span></div></li>
+      <li><span class="ic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2 3-2 5 0 7 2-2 2-4 0-7z"/><path d="M5 12c3 0 5 1.5 7 4 2-2.5 4-4 7-4-1 4.5-3.5 8-7 8s-6-3.5-7-8z"/></svg></span>
+        <div><b>每日菩薩傳訊</b><span>一段給你的提醒，陪你安定地過好今天</span></div></li>
+      <li><span class="ic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5C5.5 5 8.5 5 12 7c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z"/><path d="M12 7v12.5"/></svg></span>
+        <div><b>每月單元課程講座</b><span>每個月一個主題，跟著老師一起學</span></div></li>
+    </ul>
+    <a class="btn btn-gold mt" href="https://reurl.cc/NOnMr5" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+      加入運勢情報站
     </a>
   </section>
 
